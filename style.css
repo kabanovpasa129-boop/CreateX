@@ -1,0 +1,619 @@
+
+@media screen and (max-width:1200px){
+    navbar
+}
+
+@media screen and (max-width: 998px){
+    
+}
+
+@media screen and (max-width: 768px){
+    
+}
+
+@media screen and (max-width: 576px){
+    
+}
+
+@font-face {
+    font-family: 'digital-7';
+    src: url('fonts/digital-7.woff') format('woff');
+    font-weight:normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'digital-7';
+    src: url('fonts/digital-7.woff2') format('woff2');
+    font-weight:normal;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+:root{
+    --nav-color: #424551;
+    --mail-color: #1E212C;
+    --text-vid-p: #787A80;
+    --form-head-bg: white;
+    
+    
+    --dark-nav-color: #f4f4f4 ;
+    --dark-mail-color: #fff ;
+    --dark-text-vid-p: #efefef ;
+    --dark-form-head-bg: #373737 ;
+    
+}
+
+.light{
+    --bg: var(--form-head-bg);
+    --navigaton: var(--nav-color);
+    --paragraph: var(--text-vid-p);
+    --text-h1: var(--mail-color);
+}
+
+.dark{
+    --bg: var(--dark-form-head-bg);
+    --navigaton: var(--dark-nav-color);
+    --paragraph: var(--dark-text-vid-p);
+    --text-h1: var(--dark-mail-color);
+}
+
+
+
+
+
+body {
+    margin: 0 auto;
+    padding: 0 auto;
+    background-color: var(--bg);
+}
+
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.navbar img {
+    width: 130px;
+    height: 22px;
+    padding-right: 20px;
+}
+
+.nav__link {
+    padding-left: 40px;
+    font-size: 16px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--navigaton);
+    transition: opacity 1s linear;
+}
+
+.nav__link:hover {
+    transform: scale(1.2);
+}
+
+.phone img {
+    width: 40px;
+    height: 40px;
+    padding-right: 10px;
+    padding-left: 170px;
+}
+
+.contacts {
+    display: flex;
+    align-items: center;
+}
+
+.chat img {
+    width: 40px;
+    height: 40px;
+    padding-right: 10px;
+    padding-left: 34px;
+}
+
+
+.phonetext {
+    line-height: 1px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--navigaton);
+}
+
+.number {
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--text-h1);
+}
+
+.chat_text {
+    line-height: 1px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--navigaton);
+    height: 48px;
+    line-height: 1px;
+}
+
+.mail {
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--text-h1);
+}
+
+
+.dropbtn {
+   width: 30px;
+    height: 30px;
+    border: none;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-left: 100px
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #ddd;}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {display: block;}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .dropbtn {transform: scale(1.1);}
+
+.Hero_slider {
+    background-image: url(bg-image.jpg);
+    height: 988px;
+    padding-left: 345px;
+    padding-top: 220px;
+    background-repeat: no-repeat;
+   background-size: 100%
+}
+
+
+
+
+.slider__text h1 {
+    font-weight: 700;
+    font-family: 'Ubuntu', sans-serif;
+    color: #fff;
+    font-size: 62px;
+    line-height: 96px;
+    padding: 0 auto;
+    margin: 0 auto;
+
+}
+
+.X {
+    color: #FF5A30;
+}
+
+.slider_subtx {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 60px;
+}
+
+.btn_slider {
+    display: flex;
+
+}
+
+.left_btn button {
+    text-transform: uppercase;
+    background-color: transparent;
+    border-radius: 4px;
+    border: 1px solid #fff;
+    color: #fff;
+    width: 278px;
+    height: 58px;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+    line-height: 52px;
+    transition: 0.4s;
+}
+
+.right_btn button {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+    border-radius: 4px;
+    border: 1px solid #FF5A30;
+    background-color: #FF5A30;
+    color: #fff;
+    width: 224px;
+    height: 58px;
+    font-size: 16px;
+    line-height: 52px;
+    transition: 0.4s;
+    margin-left: 26px;
+}
+
+.right_btn button:hover,
+.left_btn button:hover {
+    transform: scale(1.1);
+
+}
+
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    user-select: none;
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    transition: 0.6s ease;
+}
+
+.prev {
+    left: 32px;
+}
+
+.next {
+    right: 32px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.slider_page {
+    padding-top: 178px;
+    display: flex;
+
+}
+
+.line_active hr {
+    border: none;
+    /* Убираем границу */
+    background-color: rgba(255, 255, 255, 1);
+    /* Цвет линии */
+    color: rgba(255, 255, 255, 1);
+    /* Цвет линии для IE6-7 */
+    height: 2px;
+    /* Толщина линии */
+    width: 178px;
+}
+
+
+
+
+.active h1 {
+    margin: 0;
+    font-family: 'Ubuntu', sans-serif;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+}
+
+.unactive h1{
+    margin: 0;
+    font-family: 'Ubuntu', sans-serif;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+
+}
+
+.unactive h1{
+    display: flex;
+}
+
+.unactive h1,
+hr {
+    margin-right: 4px
+}
+
+
+
+
+.line_unactive hr{
+      border: none;
+    /* Убираем границу */
+    background-color: rgba(255, 255, 255, 0.5);
+    /* Цвет линии */
+    color: rgba(255, 255, 255, 0.5);
+    /* Цвет линии для IE6-7 */
+    height: 2px;
+    /* Толщина линии */
+    width: 178px;
+}
+ 
+.video_pl {
+    display: flex;
+    justify-content: center;
+
+}
+
+.text_video {
+    text-align: center;
+    display: block;
+    padding-bottom: 60px;
+} 
+
+.text_video h1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 59.8px;
+    color: var(--text-h1);
+}
+
+.text_video p {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: var(--paragraph);
+}
+
+video::-webkit-media-controls-play-button {
+    background-image: url(large.svg)
+}
+
+
+.values_card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+
+.card01, .card02 {
+    border-right: 1px solid rgba(218, 219, 221, 1);
+    border-image: linear-gradient(to top right, rgba(218, 219, 221, 0),rgba(218, 219, 221, 0.5),rgba(218, 219, 221, 1),rgba(218, 219, 221, 0.5),rgba(218, 219, 221, 0));
+    border-image-slice: 1;
+    padding-right: 94px;
+    margin-right: 94px
+}
+
+.values_card h3{
+  font-family: 'Ubuntu', sans-serif;
+  text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 30px;
+    color: var(--text-h1);
+}
+
+.values_card img{
+       display: block;
+      margin: 0 auto;
+}
+
+.values_card p{
+    font-family: 'Ubuntu', sans-serif;
+     text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--paragraph);
+    padding: 0 auto;
+    margin: 0 auto;
+    line-height: 25.6px;
+}
+
+.valuse_head {
+   text-align: center;
+}
+
+.valuse_head h1{
+  font-family: 'Ubuntu', sans-serif;
+    font-weight: 700; 
+    font-size: 46px;
+    line-height: 59.8px;
+    color: var(--text-h1);
+}
+
+.valuse_head p{
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: var(--paragraph);
+}
+
+.values{
+    margin-top: 180px;
+}
+
+.inp_reg{
+  display: flex;
+    position: relative;
+   justify-content: center;
+    background-color: var(--bg);
+    width: 1180px;
+    height: auto;
+    margin: 0 auto;
+    padding-left: 58px;
+    padding-right: 58px;
+    padding-bottom: 48px;
+}
+
+
+
+
+.container {
+  position: relative;
+}
+
+.Request_form {
+ position: absolute;
+   z-index: 1;
+    left: 0;
+    right: 0;
+    
+
+    
+}
+
+.service {
+ position: relative;
+}
+
+
+
+
+.name_input{
+     background: #fff;
+    border: 2px solid #D7DADD;
+    color: #000;
+    width: 260px;
+    height: 44px;
+    border-radius: 4px;
+    margin-right: 24px;
+    background-color: #F4F5F6;
+    padding-left: 16px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    outline:none;
+}
+
+
+
+.name_label{
+    position: absolute;
+    top: -30px;
+    padding: 0 5px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--navigaton);
+   
+}
+
+
+
+.massege_input{
+    
+    border: 2px solid #D7DADD;
+    color: #000;
+    width: 414px;
+    height: 44px;
+    border-radius: 4px;
+    margin-right: 24px;
+    background-color: #F4F5F6;
+    padding-left: 16px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    outline:none;
+}
+
+.form_button{
+  background-color: #FF5A30;  
+    width: 104px ;
+   height: 44px;
+    outline:none;
+    border: 0;
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 44px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.form_button:hover{
+    background-color: #f73f10;
+}
+
+.form_head{
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+    background-color: var(--bg);
+    padding-top: 30px;
+    padding-bottom: 40px;
+    color: var(--text-h1);
+}
+
+
+.service{
+    height: 880px;
+    background-size: 100%;
+    background-image: url(background.jpg)
+}
+
+
+.clock{
+    font-family: 'digital-7';
+    color: red;
+    font-size: 30px;
+   
+}
+
+
+
+
+
+
+
+
+
+
